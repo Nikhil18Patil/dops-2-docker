@@ -9,6 +9,10 @@ app= FastAPI()
 def read_root():
     return {"Hello": "World"}
 
+@app.get("/success")
+def read_success():
+    return {"message": "This is a successful response"}
+
 
 
 if __name__ == "__main__":
