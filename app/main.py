@@ -13,6 +13,10 @@ def read_root():
 def read_success():
     return {"message": "This is a successful response"}
 
+@app.get("/failt")
+def read_success():
+    return {"message": "This is a fail response"}
+
 
 
 if __name__ == "__main__":
